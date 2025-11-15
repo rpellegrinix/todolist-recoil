@@ -1,0 +1,194 @@
+body {
+  background-color:  #DDD0C8;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+
+}
+
+.app {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 5rem;
+}
+
+.input {
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 10px;
+  
+}
+
+.input input {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  padding: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.input button {
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  width: 6rem;
+  background-color: #323232;
+  color: #DDD0C8;
+  transition: 0.2s;
+}
+
+.input button:hover {
+  background-color: #4a4a4a;
+  transform: scale(1.05);
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.botoes button {
+  cursor: pointer;
+  width: 8rem;
+  height: 3rem;
+  background-color: #323232;
+  color: #DDD0C8;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.botoes button:hover {
+  background-color: #4a4a4a;
+  transform: scale(1.05);
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+.tarefa-item {
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  border-radius: 18px;
+  width: 25rem;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.tarefa-item button {
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+
+/* botão concluir */
+.tarefa-item button:nth-child(2) {
+  margin-left: 1rem;
+  background-color: rgb(112, 184, 112);
+  color: white;
+}
+
+/* botão remover */
+.tarefa-item button:nth-child(3) {
+  margin-left: 0.5rem;
+  background-color: rgb(209, 103, 103);
+  color: white;
+}
+
+.tarefa-item button:hover {
+  transform: scale(1.05);
+}
+
+.texto-concluido {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/*         RESPONSIVIDADE        */
+
+/* Celulares pequenos (até 480px) */
+@media (max-width: 480px) {
+
+  .app {
+    margin-top: 2rem;
+    padding: 0 1rem;
+  }
+
+  /* formulário: vira coluna */
+  .input {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .input input {
+    width: 100%;
+    font-size: 1.2rem;
+  }
+
+  .input button {
+    width: 100%;
+    height: 3rem;
+  }
+
+  /* filtros */
+  .botoes {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .botoes button {
+    width: 100%;
+  }
+
+  /* tarefa */
+  .tarefa-item {
+    width: 100%;
+    flex-direction: column;
+    gap: 0.7rem;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .tarefa-item button {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* Celulares médios e alguns tablets (481px a 768px) */
+@media (max-width: 768px) {
+
+  .app {
+    margin-top: 3rem;
+    padding: 0 1rem;
+  }
+
+  .tarefa-item {
+    width: 90%;
+  }
+
+  .botoes button {
+    width: 7rem;
+  }
+
+  .input input {
+    font-size: 1.3rem;
+  }
+}
